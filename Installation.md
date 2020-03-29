@@ -15,6 +15,7 @@ Go the the frappe-bench folder and install the app:
 After the code has run re-set permissions within the frappe-bench folder with
 
 `chown -R frappe:frappe *`
+
 Then run a
 
 `bench migrate && restart`
