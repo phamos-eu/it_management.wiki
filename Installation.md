@@ -19,6 +19,6 @@ Then run a
 
 `bench migrate && restart`
 
-One finished you should see IT Managment on you dashboard.
+Once finished you should see IT Managment on you dashboard.
 
 If you have any question, please create an issue.
