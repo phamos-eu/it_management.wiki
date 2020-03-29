@@ -6,7 +6,7 @@ Go the the frappe-bench folder and install the app:
 
 `cd frappe-bench`
 
-`bench bench get-app https://github.com/tueit/it_management.git`
+`bench get-app https://github.com/tueit/it_management.git`
 
 `bench --site erp.my-company.com install-app it_management`
 
