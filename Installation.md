@@ -18,9 +18,9 @@ After the code has run re-set permissions within the frappe-bench folder with
 
 Then run a
 
-`bench migratet`
+`bench migrate`
 
-`bench restar`
+`bench restart`
 
 Once finished you should see IT Managment on you dashboard.
 
