@@ -13,8 +13,10 @@ Go the the frappe-bench folder and install the app:
 (where erp.my-company.com is your custom site name)
 
 After the code has run re-set permissions within the frappe-bench folder with
+
 `chown -R frappe:frappe *`
 Then run a
+
 `bench migrate && restart`
 
 One finished you should see IT Managment on you dashboard.
