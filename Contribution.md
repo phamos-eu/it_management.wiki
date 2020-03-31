@@ -1,0 +1,1 @@
+If you do design new DocTypes inside IT Management please add a link field to Customer. This is needed for the "Customer Filter" in the IT Management Table.
