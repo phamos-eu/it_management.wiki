@@ -12,10 +12,10 @@ A solution in IT Management is a collection of items like hardware, software and
 In Software you can manage you software installations and are able to oversee if you're licences are sufficient and up to date.
 
 # Locations
-Will be moved to it's own app soon: https://github.com/tueit/facility_management
+Used for managing customer sites. You can create Location Rooms to manage the whereabouts of your customers IT Assets. Also you can link Sockets to rooms for quick orientation on the physical layer.
 
 # Network
-In this section we are planning to manage ip networks with LAN, VLAN, WLAN, VPN etc.
+Manage Local Area Networks, Subnets, IP Addresses and Network Interface Controllers. You can also get an overview over you VLAN Management.
 
 # Service
 In this section you are able to keep track of IT Tickets and be able to monitor you service level agreements and times spent on certain tasks on your and/or your customers IT infrastructure.
