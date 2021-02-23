@@ -23,3 +23,5 @@ In this section you are able to keep track of IT Tickets and be able to monitor 
 
 ##IT Backups
 Document IT Backup jobs of your Configuration Items. Create an Overview on when IT Backups are running on your customer site
+
+For detailed documentation go to https://handbuch.tueit.de/books/it-management-app
